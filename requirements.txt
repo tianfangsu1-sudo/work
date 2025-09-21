@@ -3,3 +3,10 @@ numpy
 torch
 torchvision
 matplotlib
+streamlit
+opencv-python
+flask
+paddleocr
+paddlepaddle
+plotly
+openpyxl
